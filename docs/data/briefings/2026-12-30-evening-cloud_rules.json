@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-30-evening-cloud_rules",
+  "date": "2026-12-30",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2026-12-30T04:54:26+08:00",
+  "title": "2026-12-30 晚报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站 - 国际科技创新中心",
+    "🌍 Argentina raises price of ‘golden passport’ offering investors citizenship",
+    "📈 Google says attacker stole code of Gemini AI models in cyber breach"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站 - 国际科技创新中心",
+          "summary": "媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站 国际科技创新中心 让AI读懂大装置，“科学骑士”大科学装置专项赛交出首份实证答卷 搜狐网 为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城 北京日报 一张智能图谱，联通怀柔科学城科研与产业两张“网” 国际科技创新中心 怀柔科学城这家科学数据技能银行给科研数据配一份“使用说明书” QQ News",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DSTliTjUwaXVyam14RGVka1NadURTaDdHenpFWFU4VE15M2MzcWlOWF9GM1dTMWFKemoteHJNaEpxWjlEeXZLTmNUMHFTS0I3WF93VEdJQjNZRnpkVUxWOXBNTW1VOEo2UFg5aV9qb2t0azFpM2ZkdVNpcG42ckE?oc=5",
+          "published_at": "2026-12-29T10:57:21+08:00",
+          "tags": [
+            "AI",
+            "智能体"
+          ]
+        },
+        {
+          "title": "福建省推出19项惠台举措 - 新华网",
+          "summary": "福建省推出19项惠台举措 新华网 福建发布第六批19条惠台政策 人民网-福建频道 200余名两岸青少年同台，奏响闽台同心乐章 人民网-福建频道 福建出台19条措施 便利闽台经贸与人员往来 Shangbao Indonesia 福建宁德推出8亿元“台企招商贷” 进一步服务台商在宁投资兴业 中国新闻网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNUVIZGZYMk5HZWlqdy1ySG9NWGlia2dONW5xclhBelIzY080NU1weW41cDh6WkFvb2VHRTlaWVFhaWRlX0hqT3EtTGx1YkFWcHlfS2N4NUdkU0dwYTczekRvUjdUeE9JY2k2Q25JSk55dzBCUkpxZ2txRTNPT2ozZTBtcw?oc=5",
+          "published_at": "2026-12-29T20:41:34+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "第48届世界技能大赛金牌选手欧祖安：榫卯是中国木作的根脉，一榫一卯皆是传承 - 京报网",
+          "summary": "第48届世界技能大赛金牌选手欧祖安：榫卯是中国木作的根脉，一榫一卯皆是传承 京报网 一技之长成就精彩——第48届世界技能大赛获奖选手代表讲述奋斗故事 新华网 五位世界技能大赛金牌选手讲述成才故事：技能青年在AI浪潮中寻找不可替代的价值 中国青年网 第48届世界技能大赛获奖选手代表谈AI：人的判断依然重要 ThePaper.cn 日均训练时间超12小时、训练到只能用勺子吃饭……6位“00后”世界技能大赛获奖选手讲述备赛故事与工匠精神 每日经济新闻",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QRUY2b2JHVGRtZE0wM2t4c2ttVENNanVRWlYwUDdyclB0S1FsM1BKMkhrZXp3ZkZCMk9LamtwM3g5Z2dKTzJEb1c0NDA0SXkzOFFHdUtGdTNqdjRSdTZvV0JTRks3TWJ4OF9jU3ZtZ05ZUQ?oc=5",
+          "published_at": "2026-12-29T19:29:00+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "特朗普涉台言论暗示重大政策转变？ - 纽约时报中文网",
+          "summary": "特朗普涉台言论暗示重大政策转变？ 纽约时报中文网 特朗普拒签晶片管制法案：经济优先、向北京示好，还是把台湾当筹码？ BBC 特朗普总统涉台言论在台湾余波荡漾，朝野反应不一 美国之音 岛内空前震动，赖清德当局一片惊慌 凤凰网 绝望的民进党这次没等到美方“澄清” ThePaper.cn",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Q0NRdmZSQnNrUTlBS0M3RUVGU050R1dUUWlzelBmR3Y2a1NCYkZIdVpMekltZUhLR1lOd2lEUnlEQlhEY09QMGw0dm8tQnBIX1AzM0tOb1kzY2dMeWFrLVpkRXA4QQ?oc=5",
+          "published_at": "2026-12-29T12:41:20+08:00",
+          "tags": [
+            "政策"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+          "published_at": "2026-12-30T04:10:37+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+          "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+          "published_at": "2026-12-30T04:01:36+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Israel joining UNICEF board despite killing over 20,000 children",
+          "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+          "published_at": "2026-12-30T03:13:28+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+          "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+          "published_at": "2026-12-30T02:43:30+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "published_at": "2026-12-30T03:44:35+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "published_at": "2026-12-30T03:01:43+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+          "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+          "published_at": "2026-12-30T02:28:32+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+          "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+          "published_at": "2026-12-30T01:56:37+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2114,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}
