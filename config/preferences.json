@@ -3,7 +3,7 @@
     "name": "PulseBrief 私人简报",
     "subtitle": "双引擎专属资讯流 · 安卓 PWA + 微信推送",
     "timezone": "Asia/Shanghai",
-    "site_url": ""
+    "site_url": "https://lichuanpei12-coder.github.io/pulsebrief"
   },
   "modes": {
     "strategy": "split_schedule",

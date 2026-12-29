@@ -3,9 +3,9 @@
     "name": "PulseBrief 私人简报",
     "subtitle": "双引擎专属资讯流 · 安卓 PWA + 微信推送",
     "timezone": "Asia/Shanghai",
-    "site_url": ""
+    "site_url": "https://lichuanpei12-coder.github.io/pulsebrief"
   },
-  "updated_at": "2026-12-29T12:57:33+08:00",
+  "updated_at": "2026-12-29T13:10:46+08:00",
   "preferences_snapshot": {
     "strategy": "split_schedule",
     "never_auto_launch_antigravity": true,
