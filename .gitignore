@@ -1,0 +1,17 @@
+# 密钥与本地敏感配置（绝不提交）
+.env
+.env.local
+*.secret
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 临时文件与系统文件
+.DS_Store
+Thumbs.db
+tmp/
+*.log

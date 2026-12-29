@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>PulseBrief 私人简报</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./icon.svg" alt="PulseBrief" class="brand-icon" />
+        <div>
+          <h1 id="app-title">PulseBrief 私人简报</h1>
+          <p id="app-subtitle">双引擎专属资讯流</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="refresh-btn" class="icon-btn" title="刷新最新简报" aria-label="刷新">↻</button>
+        <button id="theme-btn" class="icon-btn" title="切换浅色/深色模式" aria-label="切换主题">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 视图 1：简报阅读 -->
+    <section id="view-briefing" class="view active">
+      <div id="briefing-hero" class="hero-card">
+        <div class="skeleton-line"></div>
+      </div>
+
+      <div id="category-tabs" class="pill-bar" role="tablist" aria-label="板块筛选"></div>
+
+      <div id="search-wrap" class="search-wrap">
+        <input id="search-input" type="search" placeholder="在当前简报中搜索关键词…" autocomplete="off" />
+      </div>
+
+      <div id="briefing-content" class="sections-wrap"></div>
+    </section>
+
+    <!-- 视图 2：往期归档 -->
+    <section id="view-archive" class="view">
+      <div class="panel-header">
+        <h2>往期简报归档</h2>
+        <span id="archive-count" class="muted"></span>
+      </div>
+      <div id="archive-list" class="archive-list"></div>
+    </section>
+
+    <!-- 视图 3：我的收藏 -->
+    <section id="view-bookmarks" class="view">
+      <div class="panel-header">
+        <h2>我的收藏夹</h2>
+        <button id="clear-bookmarks-btn" class="text-btn">清空</button>
+      </div>
+      <div id="bookmarks-list" class="sections-wrap"></div>
+    </section>
+
+    <!-- 视图 4：偏好与双模式 -->
+    <section id="view-prefs" class="view">
+      <div class="panel-header">
+        <h2>双引擎模式与偏好</h2>
+        <span class="badge badge-antigravity">对话即可修改</span>
+      </div>
+      <div id="prefs-panel" class="prefs-wrap"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <button class="nav-btn active" data-view="briefing">
+      <span class="nav-ico">📰</span>
+      <span>简报</span>
+    </button>
+    <button class="nav-btn" data-view="archive">
+      <span class="nav-ico">🗂️</span>
+      <span>往期</span>
+    </button>
+    <button class="nav-btn" data-view="bookmarks">
+      <span class="nav-ico">⭐</span>
+      <span>收藏</span>
+    </button>
+    <button class="nav-btn" data-view="prefs">
+      <span class="nav-ico">🎛️</span>
+      <span>偏好</span>
+    </button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{
+  "app": {
+    "name": "PulseBrief 私人简报",
+    "subtitle": "双引擎专属资讯流 · 安卓 PWA + 微信推送",
+    "timezone": "Asia/Shanghai",
+    "site_url": ""
+  },
+  "modes": {
+    "strategy": "split_schedule",
+    "never_auto_launch_antigravity": true,
+    "description": "默认分时段策略：早报由云端自动推送；晚报优先留给你打开 Antigravity 时主动触发深度版，也可按需开启晚报云端兜底。",
+    "slots": {
+      "morning": {
+        "label": "早报",
+        "owner": "cloud",
+        "cloud_fallback": true,
+        "target_time": "08:00",
+        "max_items_per_category": 4
+      },
+      "evening": {
+        "label": "晚报",
+        "owner": "antigravity",
+        "cloud_fallback": true,
+        "target_time": "21:00",
+        "fallback_time": "21:30",
+        "max_items_per_category": 4
+      },
+      "special": {
+        "label": "深度加餐",
+        "owner": "antigravity",
+        "cloud_fallback": false,
+        "max_items_per_category": 6
+      }
+    }
+  },
+  "style": {
+    "tone": "客观精炼、有信息增量、像私人研究员做重点汇报",
+    "language": "zh-CN",
+    "summary_length": "每条 60~110 字，先给结论再给关键事实",
+    "include_tldr": true,
+    "include_source_links": true,
+    "max_total_items": 14
+  },
+  "filters": {
+    "boost_keywords": [
+      "AI",
+      "大模型",
+      "Agent",
+      "智能体",
+      "开源",
+      "芯片",
+      "算力",
+      "DeepSeek",
+      "Gemini",
+      "Claude",
+      "OpenAI",
+      "央行",
+      "政策",
+      "半导体",
+      "机器人"
+    ],
+    "mute_keywords": [
+      "娱乐圈",
+      "明星绯闻",
+      "八卦",
+      "彩票",
+      "星座",
+      "软文广告"
+    ],
+    "dedupe_similarity_threshold": 0.55,
+    "max_article_age_hours": 36
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI 前沿与大模型",
+      "icon": "🤖",
+      "enabled": true,
+      "weight": 10,
+      "focus": "头部模型发布、AI Agent 落地、安全与治理、开源生态、算力芯片、科研突破",
+      "feeds": [
+        {
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/feed.xml"
+        },
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "name": "Hacker News AI (HNRSS)",
+          "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent&points=80"
+        },
+        {
+          "name": "机器之心 / 少数派科技 (备选聚合)",
+          "url": "https://www.jiqizhixin.com/rss"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "中国国内大事",
+      "icon": "🇨🇳",
+      "enabled": true,
+      "weight": 9,
+      "focus": "宏观经济政策、重要会议、产业动向、重大基建、民生与社会热点",
+      "feeds": [
+        {
+          "name": "新华网要闻",
+          "url": "http://www.xinhuanet.com/politics/news_politics.xml"
+        },
+        {
+          "name": "联合早报中国",
+          "url": "https://www.zaobao.com/rss/news/china"
+        },
+        {
+          "name": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国际地缘与突发",
+      "icon": "🌍",
+      "enabled": true,
+      "weight": 9,
+      "focus": "大国关系、地缘冲突、全球经贸管制、重大国际突发事件",
+      "feeds": [
+        {
+          "name": "BBC World News",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "name": "Reuters / Google News 国际",
+          "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml"
+        }
+      ]
+    },
+    {
+      "id": "tech_finance",
+      "name": "科技与财经市场",
+      "icon": "📈",
+      "enabled": true,
+      "weight": 8,
+      "focus": "半导体与消费电子、科技巨头财报、全球央行利率、能源与资本市场异动",
+      "feeds": [
+        {
+          "name": "36氪快讯",
+          "url": "https://36kr.com/feed"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/feed/"
+        },
+        {
+          "name": "CNBC Top News",
+          "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+        }
+      ]
+    }
+  ],
+  "notification": {
+    "channel": "auto",
+    "description": "auto 会自动检测环境变量中配置了哪个微信推送通道（优先 PushPlus，其次 WxPusher）。",
+    "max_items_in_wechat_card": 12,
+    "send_full_summary_in_wechat": true
+  },
+  "cloud_llm": {
+    "provider": "openai_compatible",
+    "model": "gemini-2.5-flash",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "temperature": 0.3,
+    "fallback_to_rule_mode_if_no_key": true,
+    "notes": "支持任意 OpenAI 兼容接口（如 Gemini OpenAI 兼容端点、DeepSeek、通义千问、智谱 GLM、OpenRouter 等），密钥仅从环境变量/GitHub Secrets 读取，绝不写入本文件。"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "note": "初始化双引擎配置：早报云端自动 + 晚报 Antigravity 深度优先（支持云端兜底），开启全部四大板块。"
+    }
+  ]
+}

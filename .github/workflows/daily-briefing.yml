@@ -1,0 +1,78 @@
+name: PulseBrief Cloud Briefing
+
+on:
+  schedule:
+    # 北京时间 08:00 早报（UTC 00:00）
+    - cron: "0 0 * * *"
+    # 北京时间 21:30 晚报兜底检查（UTC 13:30，若今晚已通过 Antigravity 发布则自动跳过）
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "推送场次（morning 早报 / evening 晚报）"
+        required: true
+        default: "morning"
+        type: choice
+        options:
+          - morning
+          - evening
+      force:
+        description: "是否忽略今日防重强制重新生成"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run cloud briefing engine
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
+          WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SLOT="${{ inputs.slot }}"
+            EXTRA=""
+            if [ "${{ inputs.force }}" = "true" ]; then
+              EXTRA="--force"
+            fi
+          elif [ "${{ github.event.schedule }}" = "30 13 * * *" ]; then
+            SLOT="evening"
+            EXTRA="--fallback-only"
+          else
+            SLOT="morning"
+            EXTRA=""
+          fi
+
+          echo "Running PulseBrief cloud engine: slot=${SLOT} ${EXTRA}"
+          python scripts/run_cloud.py --slot "${SLOT}" ${EXTRA}
+
+      - name: Commit and push updated briefings
+        run: |
+          git config user.name "PulseBrief Bot"
+          git config user.email "pulsebrief-bot@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "No new briefing changes to commit."
+            exit 0
+          fi
+          git commit -m "briefing: automated cloud update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push
