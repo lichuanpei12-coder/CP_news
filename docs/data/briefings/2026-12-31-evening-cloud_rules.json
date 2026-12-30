@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-31-evening-cloud_rules",
+  "date": "2026-12-31",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2026-12-31T07:35:46+08:00",
+  "title": "2026-12-31 晚报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？ - ThePaper.cn",
+    "🌍 How are Cubans reacting to the US attack on Havana?",
+    "📈 Google says the Gemini hack was material. It hasn’t said why"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？ - ThePaper.cn",
+          "summary": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？ ThePaper.cn 一文看懂：美国芯片出口管制法元旦生效后将如何影响中国和全球 美国之音 “最严禁令”面前，何以不慌张 凤凰网 331票对0票后，中国智驾最需要补的一课 新浪财经 【外媒瞧一瞧】美国芯片管制再升级，先“卡”住了谁？ 中国日报网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTXpSblhMZERpQ0RhUXRzWFJ4dE9hR3JXaWZIc1VhVWZWWnd1eHR4d2R4TGN3ZWdDckh5dXVrNm5sQkxzeFZITUdHSkhQMzZ6dXQzU3VGQ0VjclNwN01PUw?oc=5",
+          "published_at": "2026-12-30T21:50:05+08:00",
+          "tags": [
+            "AI",
+            "芯片",
+            "算力"
+          ]
+        },
+        {
+          "title": "2027年人社部门将落细落实就业优先政策 - ThePaper.cn",
+          "summary": "2027年人社部门将落细落实就业优先政策 ThePaper.cn 在Google 新闻上查看更多头条新闻和观点",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZF8yenA3dE1qamlNQ1pzb3FZRGZ1SkxqdUZGMXVWeDFEeE5aYktjVXBzYVRlM2VXb2hhVWN4UHpPQVVaY1QyTlhKd0JPbFV2cVpRV1FmRzhkbGRFY29OTQ?oc=5",
+          "published_at": "2026-12-30T22:35:59+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "广州地铁线网运营里程突破800公里 - 新华网",
+          "summary": "广州地铁线网运营里程突破800公里 新华网 广州地铁运营里程达814公里，全国地铁10强市格局生变 虎嗅网 广州地铁十二号线、十三号线全线开通- 中国日报网 China Daily 广州地铁运营里程达814公里 426座车站遍布全城各区域 搜狐网 中国第三座城市！广州地铁突破800公里 凤凰网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85c2ZxdGVJTWhzMWR1d1BQRUlGUkhMdFVldkFHeGU0UUpBWERlWUlTSlFlQ2lQQUFfVXhIZ2Z4YkkwdF82S0YxaUNFWXFsVkF0ZXRyNUczVTJlZ0VsVnJlaC1fS2pzRzNEeEk3QXJrTy1meGo5STdOWHVsM0VuX28?oc=5",
+          "published_at": "2026-12-30T21:34:16+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "中国经济圆桌会丨专家：明年财政政策既要加力又要提效 - 新华网",
+          "summary": "中国经济圆桌会丨专家：明年财政政策既要加力又要提效 新华网 我们的2026丨一系列惠民举措扎实落地 融融暖意送到千家万户 新浪新闻_手机新浪网 消费时评｜民生更“实” 消费信心才更“足” ThePaper.cn 2027年财政的钱怎么花？ 凤凰网 焦点访谈丨长护险、老幼共托等织密保障网 这份民生答卷扎实温暖 搜狐网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm1OUUszUG1TZ0xON1BpUDZHVy1fa1FyZmw0WVJtc1dnbUNyMzF4ZHlNSTd3LUYtT0o1U0EzQXlPQllkb2ZZR01PbXo3OU5wZFRBT3UyWEJPMzBhMjJhR25VRkpzVEFza1U4RmpDcW96WkpGQnBsY29jbkc0bnU3QXRvWTFRWEZ5?oc=5",
+          "published_at": "2026-12-30T21:03:59+08:00",
+          "tags": [
+            "政策"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "How are Cubans reacting to the US attack on Havana?",
+          "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+          "published_at": "2026-12-31T06:42:02+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T05:03:27+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+          "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+          "published_at": "2026-12-31T05:00:10+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+          "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+          "published_at": "2026-12-31T04:55:39+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "published_at": "2026-12-31T02:24:15+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "published_at": "2026-12-30T23:27:00+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "published_at": "2026-12-30T21:33:31+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+          "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+          "published_at": "2026-12-31T07:13:14+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2102,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}
