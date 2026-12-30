@@ -5,7 +5,7 @@
     "timezone": "Asia/Shanghai",
     "site_url": "https://lichuanpei12-coder.github.io/CP_news"
   },
-  "updated_at": "2026-12-30T04:54:26+08:00",
+  "updated_at": "2026-12-30T12:41:52+08:00",
   "preferences_snapshot": {
     "strategy": "split_schedule",
     "never_auto_launch_antigravity": true,
@@ -114,9 +114,32 @@
       "engine": "cloud_rules",
       "engine_label": "📡 云端规则版",
       "created_at": "2026-12-30T04:54:26+08:00"
+    },
+    "2026-12-30:morning": {
+      "id": "2026-12-30-morning-cloud_rules",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "created_at": "2026-12-30T12:41:52+08:00"
     }
   },
   "briefings": [
+    {
+      "id": "2026-12-30-morning-cloud_rules",
+      "date": "2026-12-30",
+      "slot": "morning",
+      "slot_label": "早报",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "title": "2026-12-30 早报 · 精选快讯",
+      "tldr": [
+        "🇨🇳 出入境证件“全程网办”政策实施范围进一步扩大 - 中青在线",
+        "🌍 Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+        "📈 Google says attacker stole code of Gemini AI models in cyber breach"
+      ],
+      "total_items": 12,
+      "created_at": "2026-12-30T12:41:52+08:00",
+      "file": "data/briefings/2026-12-30-morning-cloud_rules.json"
+    },
     {
       "id": "2026-12-30-evening-cloud_rules",
       "date": "2026-12-30",

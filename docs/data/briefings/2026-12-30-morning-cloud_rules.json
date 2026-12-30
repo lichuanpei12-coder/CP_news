@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-30-morning-cloud_rules",
+  "date": "2026-12-30",
+  "slot": "morning",
+  "slot_label": "早报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2026-12-30T12:41:52+08:00",
+  "title": "2026-12-30 早报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 出入境证件“全程网办”政策实施范围进一步扩大 - 中青在线",
+    "🌍 Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+    "📈 Google says attacker stole code of Gemini AI models in cyber breach"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "出入境证件“全程网办”政策实施范围进一步扩大 - 中青在线",
+          "summary": "出入境证件“全程网办”政策实施范围进一步扩大 中青在线 国家移民管理局关于扩大公民出入境证件“全程网办”政策实施范围的公告 国家移民管理局 1月1日起护照过期在微信小程序就能重办！广东这些城市已实现“全程网办” 搜狐网 直通部委｜出入境证件“全程网办”扩围至102城(地区) 文旅部发布双节假期出游提示 Jiemian.com 公民出入境证件网办范围新增52城，明年起实施 扩大“全程网办”政策 中华网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PcExjelZqX19BcHBGYXdScVB5M2pDSERCR0NrS2NUdmVranlXS0hua3B4RUI3blh3RHBTcEluMkphSnZiZkZBWWYwNUt3UnRLNzYydElCdW5RT1Z1Z0JBa3ZTTTlrTEczWUd4cGdraG1Ta0tqSENmNA?oc=5",
+          "published_at": "2026-12-30T11:03:00+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "大国外交2026｜多边主义 - 人民网",
+          "summary": "大国外交2026｜多边主义 人民网 大国外交2026｜多边主义- 中国日报网 China Daily 引领的力量 人民日报 王毅出席2026年国际形势与中国外交研讨会并作主旨发言 中华人民共和国外交部 王毅谈中俄美元首会晤：今天必须回答“大国如何正确相处、同为世界和平托底”之问 ThePaper.cn",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2Z0tGbzBhbW9TWWxGTTVrc2lLQTJ3RFhYbFdlT0FLVTdRamR6WmJ6Q1dLZ1RkXzhLYWJxZFF2M3BReXV3TUpJVjAyU0ZMa2ttSFlfTS1QVWppZUNpekNrOUpKVkgwODF3cDNhSUFzbGh1UQ?oc=5",
+          "published_at": "2026-12-30T10:20:00+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "国际舆论批评美国出口管制冲击全球产供链 - 凤凰网",
+          "summary": "国际舆论批评美国出口管制冲击全球产供链 凤凰网 认知工作室| 漫评：“收紧出口”--国际 人民网国际 331票对0票后，中国智驾最需要补的一课 新浪财经 “最严禁令”面前，何以不慌张 凤凰网 【外媒瞧一瞧】美国芯片管制再升级，先“卡”住了谁？ 中国日报网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uUDdyaEZrSjhhUWtsMlRPMjVzelp0cGtacGVIQkdibnltd1NyNExHZHpPUWVrRXNQSTl4UGdTUXM2bHRVWHhtSnFmN0I?oc=5",
+          "published_at": "2026-12-30T06:28:26+08:00",
+          "tags": [
+            "芯片"
+          ]
+        },
+        {
+          "title": "媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站 - 国际科技创新中心",
+          "summary": "媒体关注丨《中国改革报》：从“数据富矿”到“产业高地”，怀柔科学城的AI下一站 国际科技创新中心 让AI读懂大装置，“科学骑士”大科学装置专项赛交出首份实证答卷 搜狐网 为智能体编写“菜谱”，科学数据技能银行落户怀柔科学城 北京日报 释放科学数据价值！怀柔为AI赋能科学研究搭台 国际科技创新中心 聚焦信息与智能产业发展 怀柔科学城创新引擎媒体沙龙第三期举办 中国经济网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DSTliTjUwaXVyam14RGVka1NadURTaDdHenpFWFU4VE15M2MzcWlOWF9GM1dTMWFKemoteHJNaEpxWjlEeXZLTmNUMHFTS0I3WF93VEdJQjNZRnpkVUxWOXBNTW1VOEo2UFg5aV9qb2t0azFpM2ZkdVNpcG42ckE?oc=5",
+          "published_at": "2026-12-29T10:57:21+08:00",
+          "tags": [
+            "AI",
+            "智能体"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+          "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+          "published_at": "2026-12-30T12:01:48+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T11:43:45+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+          "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T11:31:51+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+          "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+          "published_at": "2026-12-30T10:59:33+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "published_at": "2026-12-30T05:08:46+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "published_at": "2026-12-30T12:37:33+08:00",
+          "tags": [
+            "claude"
+          ]
+        },
+        {
+          "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+          "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "published_at": "2026-12-30T12:38:07+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+          "published_at": "2026-12-30T12:09:25+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2106,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}
