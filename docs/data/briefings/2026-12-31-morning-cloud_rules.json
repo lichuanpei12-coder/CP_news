@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-31-morning-cloud_rules",
+  "date": "2026-12-31",
+  "slot": "morning",
+  "slot_label": "早报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2026-12-31T12:46:31+08:00",
+  "title": "2026-12-31 早报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 国际舆论批评美国出口管制冲击全球产供链--国际 - 人民网",
+    "🌍 Israeli president condemns racist attacks against Arab minority",
+    "📈 Google says the Gemini hack was material. It hasn’t said why"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "国际舆论批评美国出口管制冲击全球产供链--国际 - 人民网",
+          "summary": "国际舆论批评美国出口管制冲击全球产供链--国际 人民网 一文看懂：美国芯片出口管制法元旦生效后将如何影响中国和全球 美国之音 “最严禁令”面前，何以不慌张 凤凰网 玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？ ThePaper.cn 深夜，集体跳水！科技巨头，突传大消息 东方财富",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GNTY5UUFGZ08waTJham5Gd3FReTJFOENldzBaRG5YTEZnLWI0cVRXcUJHTGFtYjk1cXJ1bDJheFpCeEFqODhLbjJBX0M3ZWxueUNLM3pPcHlyNFdjcHJsdHNVY1JYOHEweVQw?oc=5",
+          "published_at": "2026-12-31T09:08:00+08:00",
+          "tags": [
+            "AI",
+            "芯片",
+            "算力"
+          ]
+        },
+        {
+          "title": "一周园区要闻盘点〔161〕丨《中国新赛道研究报告2026》发布；众智园建设推进会举行 - 国际科技创新中心",
+          "summary": "一周园区要闻盘点〔161〕丨《中国新赛道研究报告2026》发布；众智园建设推进会举行 国际科技创新中心 聚焦算法向善与网络文化生态 2026网络文化传播年会在福建召开 光明网 马未都谈“文脉新传”、可灵AI秀4.5模型，海淀这场大会聚焦AI与内容创作 凤凰网 2026海淀区网络传播发展大会举办 探索AI赋能创作新路径 中华网 海淀为“一人公司”搭平台，首批15位AI创作者签约入驻 搜狐网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iemxTd29oT1dmUDNaVmJ2dGROMC13QndFaVU2djRlRk9OaVJvUEtIbGVEZzk2cnpxSGRibFBfejJId3lnLWZMSW42N3hEdFUwWlBDVGw2OVN4Y0hWMktQdDhPelV3SkU2YjEtMGF5NW96LWYxSWFB?oc=5",
+          "published_at": "2026-12-31T09:15:51+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "2027新年献词｜点亮归灯，为下一次远行续航 - 凤凰网财经",
+          "summary": "2027新年献词｜点亮归灯，为下一次远行续航 凤凰网财经 AI狂奔，何以“为”人——新华体育2027新年献词 新华网 钟华论：共绘中国式现代化新气象——2027年新年献词- 中国日报网 China Daily 评论指出南方周末2027新年献词将结构困境转化为个人心境与Human叙事 虎嗅网 新浪网· 新浪网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zOXhUR2t6UUl3ZlhWcVNaMXdoNFpnSkxnQ3BQajZvNXp4aUtvWEZhLUp4VXZiOVhBMzRIUUQ4aWJGVEstcTFYLVhQc1dLal83?oc=5",
+          "published_at": "2026-12-31T08:38:50+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "2026 看中国创新滚烫时刻 硬核瞬间记录求索 - 中华网",
+          "summary": "2026 看中国创新滚烫时刻 硬核瞬间记录求索 中华网 科技加速改变生活 人民日报 2026，看中国创新滚烫时刻- 中国日报网 China Daily 科学与健康｜2026中国科技从追赶突围向引领争先 光明网 向前沿探索 向场景扎根 人民网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5STWRKWm1hVy1CUWVtOHp5VzMwRTVtNmgzZWRVdk9zSFBBX3JwUm5GcmRMcVY4NWhvVms1Z2czSnlJSnQ0MVpGdUtTNXgtcWtJaVFoc0xrTEJ5MWZBZFJPclBGaG9aZmk1NWsyLWFOS2k?oc=5",
+          "published_at": "2026-12-30T20:45:34+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Israeli president condemns racist attacks against Arab minority",
+          "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+          "published_at": "2026-12-31T11:05:58+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+          "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+          "published_at": "2026-12-31T11:03:33+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+          "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+          "published_at": "2026-12-31T10:26:07+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "published_at": "2026-12-31T10:25:41+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "published_at": "2026-12-31T02:24:15+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "published_at": "2026-12-30T23:27:00+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        },
+        {
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "published_at": "2026-12-30T21:33:31+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "China's factory activity contracts for a third straight month",
+          "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "published_at": "2026-12-31T10:42:53+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2093,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}

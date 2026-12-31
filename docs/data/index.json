@@ -5,7 +5,7 @@
     "timezone": "Asia/Shanghai",
     "site_url": "https://lichuanpei12-coder.github.io/CP_news"
   },
-  "updated_at": "2026-12-31T07:35:46+08:00",
+  "updated_at": "2026-12-31T12:46:31+08:00",
   "preferences_snapshot": {
     "strategy": "split_schedule",
     "never_auto_launch_antigravity": true,
@@ -126,9 +126,32 @@
       "engine": "cloud_rules",
       "engine_label": "📡 云端规则版",
       "created_at": "2026-12-31T07:35:46+08:00"
+    },
+    "2026-12-31:morning": {
+      "id": "2026-12-31-morning-cloud_rules",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "created_at": "2026-12-31T12:46:31+08:00"
     }
   },
   "briefings": [
+    {
+      "id": "2026-12-31-morning-cloud_rules",
+      "date": "2026-12-31",
+      "slot": "morning",
+      "slot_label": "早报",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "title": "2026-12-31 早报 · 精选快讯",
+      "tldr": [
+        "🇨🇳 国际舆论批评美国出口管制冲击全球产供链--国际 - 人民网",
+        "🌍 Israeli president condemns racist attacks against Arab minority",
+        "📈 Google says the Gemini hack was material. It hasn’t said why"
+      ],
+      "total_items": 12,
+      "created_at": "2026-12-31T12:46:31+08:00",
+      "file": "data/briefings/2026-12-31-morning-cloud_rules.json"
+    },
     {
       "id": "2026-12-31-evening-cloud_rules",
       "date": "2026-12-31",
