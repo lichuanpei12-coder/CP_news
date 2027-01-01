@@ -1,0 +1,163 @@
+{
+  "id": "2027-01-01-morning-cloud_rules",
+  "date": "2027-01-01",
+  "slot": "morning",
+  "slot_label": "早报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2027-01-01T13:01:52+08:00",
+  "title": "2027-01-01 早报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 八部门：启动实施重点群体创业推进行动",
+    "🌍 Trump raises US auto tariffs on Canada in trade war escalation",
+    "📈 The AI graveyard: a running list of projects and startups that didn’t make it"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "八部门：启动实施重点群体创业推进行动",
+          "summary": "记者12日从人力资源和社会保障部了解到，我国将聚焦高校毕业生、农民工、就业困难人员等重点群体，完善落实扶持政策，优化提供创业服务，支持更多重点群体投身创业活动。",
+          "source": "新华网要闻",
+          "url": "http://www.news.cn/politics/2022-12/12/c_1129202954.htm",
+          "published_at": "",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "新华全媒+｜精准保供稳价 彰显经济韧性——2022中国经济观察之物价篇",
+          "summary": "今年以来，全球通胀居高不下，中国经济坚持稳中求进总基调，精准把握政策保供稳价力度，保持物价平稳运行，彰显经济韧性。12月6日召开的中共中央政治局会议在总结今年工作中指出，“就业物价基本平稳，粮食安全、能源安全和人民生活得到有效保障”。",
+          "source": "新华网要闻",
+          "url": "http://www.news.cn/politics/2022-12/10/c_1129198984.htm",
+          "published_at": "",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "2023“我向总理说句话”网民建言征集活动开始",
+          "summary": "12月8日起，中国政府网联合人民网、新华网、中国日报网、光明网等23家网络平台，以及各地区、相关部门政府网站开展2023“我向总理说句话”网民建言征集活动，听取网民对政府工作的意见建议，推动公共政策进一步完善。",
+          "source": "新华网要闻",
+          "url": "http://www.news.cn/politics/2022-12/08/c_1129193221.htm",
+          "published_at": "",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "微视频｜“新”在中国",
+          "summary": "新时代的中国，日新月异。",
+          "source": "新华网要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
+          "published_at": "",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T12:10:27+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T10:52:11+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "published_at": "2027-01-01T10:47:11+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T09:43:18+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "published_at": "2027-01-01T02:30:00+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "The government squeezes in one more startup stake before 2027",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "published_at": "2027-01-01T08:27:13+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "published_at": "2027-01-01T07:22:08+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "published_at": "2026-12-31T02:24:15+08:00",
+          "tags": [
+            "AI",
+            "gemini"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2014,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}
