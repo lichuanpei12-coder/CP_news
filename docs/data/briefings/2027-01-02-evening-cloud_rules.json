@@ -1,0 +1,207 @@
+{
+  "id": "2027-01-02-evening-cloud_rules",
+  "date": "2027-01-02",
+  "slot": "evening",
+  "slot_label": "晚报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2027-01-02T04:57:31+08:00",
+  "title": "2027-01-02 晚报 · 精选快讯",
+  "tldr": [
+    "🤖 The frustrations of Show HN in the AI age",
+    "🇨🇳 蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响 - 新华网",
+    "🌍 Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "📈 OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+  ],
+  "sections": [
+    {
+      "category_id": "ai",
+      "category_name": "AI 前沿与大模型",
+      "icon": "🤖",
+      "items": [
+        {
+          "title": "The frustrations of Show HN in the AI age",
+          "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 209 # Comments: 136",
+          "source": "Hacker News AI (HNRSS)",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "published_at": "2027-01-01T23:42:20+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+          "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 386 # Comments: 339",
+          "source": "Hacker News AI (HNRSS)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "published_at": "2027-01-01T23:04:49+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 248 # Comments: 530",
+          "source": "Hacker News AI (HNRSS)",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "published_at": "2027-01-01T21:04:49+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "AI isn't out of control. Its CEOs are",
+          "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 190 # Comments: 49",
+          "source": "Hacker News AI (HNRSS)",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "published_at": "2027-01-01T09:20:18+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响 - 新华网",
+          "summary": "蒸蒸日上的中国为世界增添信心与希望——习近平主席二〇二七年新年贺词引发国际社会热烈反响 新华网 国家主席习近平发表二〇二七年新年贺词 新浪新闻 时政微纪录丨直抵人心的声音2027 央视网 【央视快评】辉煌靠实干铸就- 中国日报网 China Daily 学习手记·聆听新年贺词｜“新新三样”擦亮中国名片 光明网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZjgyWjA5TEoxUTBvcHAtVUpfZ0NUSXRjbGswVnZaVHpzZGVicTM1bG95anRqS0Y3YXZqYzZsR05WR2ZXZmVzaUQtaTJLdFBYVUxEY3U3SUhZNzVESHBJemt6QzliaXkwTXU2SElfZlU1SGZJZmY5c1dHZzR1Zw?oc=5",
+          "published_at": "2027-01-02T00:59:15+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "三名航天员在中国空间站为全国人民送上新年祝福 - 搜狐网",
+          "summary": "三名航天员在中国空间站为全国人民送上新年祝福 搜狐网 3名航天员在中国空间站为全国人民送上新年祝福 中国日报网 神舟二十四号航天员乘组在轨辞旧迎新 凤凰网 神二十四乘组在轨辞旧迎新 共赴崭新征程 中华网 视频丨以实干奔赴新征程 中国航天员在轨辞旧迎新 搜狐网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVVnYzdIdWM2MjdrODZhRnJGVnRWQ0N0czhleFVYbUIxZUZmUGFJVGNtc09sYjg3eWNsb0xLTW9XdlFmVVR1cVp1TE5BYTBXNWlGV21zcmp3M2lmOWQ0cTZYUGh4WE1MSnhyVi1UN3NBeGgtUXdvekV0YmU3RnRHaGg4aFNZZWo5VFpNVA?oc=5",
+          "published_at": "2027-01-02T00:00:00+08:00",
+          "tags": []
+        },
+        {
+          "title": "129万“抗癌针”医保支付今起落地：淋巴瘤患者陈女士单次入院费用29.2万元，经医保结算后个人负担9.8万元 - ThePaper.cn",
+          "summary": "129万“抗癌针”医保支付今起落地：淋巴瘤患者陈女士单次入院费用29.2万元，经医保结算后个人负担9.8万元 ThePaper.cn 107种创新药降价，有的降幅超6成 凤凰网 百万“抗癌针”进医保，患者自付10万左右！1月1日起落地湖南 新浪财经 单粒价格从300元降至62元，一款罕见病药的新年破冰 ThePaper.cn CAR-T入医保 北京首例受益患者发声 负担骤然减轻 中华网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56VklqbEFtYUlyRl9KSE5qRkE3dTlhWVA1eEFYeERlUC05bFBvRUhvdjA2U2lhVWdXcjQ5UEpQeDdOc0ZQTEtsRlJKVlRKZ1VyWTI5b25GaUVYZm4zR2tzZg?oc=5",
+          "published_at": "2027-01-01T22:18:00+08:00",
+          "tags": []
+        },
+        {
+          "title": "180米爬升，18层终点，2027上海长滩观光塔登高赛完赛 - 上观",
+          "summary": "180米爬升，18层终点，2027上海长滩观光塔登高赛完赛 上观 在上海定制新年｜非遗展演亮相546米高空，海上日出映照金山海岸 搜狐网 登高逐光！跑向崭新一年 凤凰网 跟着赛事打卡上海！我们为你精选了这些赛事！ ThePaper.cn 登高启新岁 奋进向未来 2027上海市民东方明珠元旦登高祝福跑鸣枪开跑 腾讯新闻",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVWFBNWRlcFc3LTZ1YnNuRmZ3Mk5YeHJNRk92ajNpOVZlZWR2Smg0bS1Gall3RDhkYUhrU0R2M3JTTDdUN0pHcmRyQXNPT0VEMUctakJPYkhKZw?oc=5",
+          "published_at": "2027-01-01T22:17:00+08:00",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T04:52:08+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T04:09:27+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+          "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+          "published_at": "2027-01-02T03:23:44+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "source": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T02:18:02+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published_at": "2027-01-02T01:22:10+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "published_at": "2027-01-02T02:00:00+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+          "published_at": "2027-01-02T01:29:19+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "published_at": "2027-01-01T02:30:00+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2135,
+    "estimated_tokens": 0,
+    "total_items": 16
+  }
+}
