@@ -5,7 +5,7 @@
     "timezone": "Asia/Shanghai",
     "site_url": "https://lichuanpei12-coder.github.io/CP_news"
   },
-  "updated_at": "2027-01-02T04:57:31+08:00",
+  "updated_at": "2027-01-02T12:36:43+08:00",
   "preferences_snapshot": {
     "strategy": "split_schedule",
     "never_auto_launch_antigravity": true,
@@ -150,9 +150,32 @@
       "engine": "cloud_rules",
       "engine_label": "📡 云端规则版",
       "created_at": "2027-01-02T04:57:31+08:00"
+    },
+    "2027-01-02:morning": {
+      "id": "2027-01-02-morning-cloud_rules",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "created_at": "2027-01-02T12:36:43+08:00"
     }
   },
   "briefings": [
+    {
+      "id": "2027-01-02-morning-cloud_rules",
+      "date": "2027-01-02",
+      "slot": "morning",
+      "slot_label": "早报",
+      "engine": "cloud_rules",
+      "engine_label": "📡 云端规则版",
+      "title": "2027-01-02 早报 · 精选快讯",
+      "tldr": [
+        "🇨🇳 总书记旗帜鲜明回答全面从严治党“五问” - 求是",
+        "🌍 France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+        "📈 OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+      ],
+      "total_items": 12,
+      "created_at": "2027-01-02T12:36:43+08:00",
+      "file": "data/briefings/2027-01-02-morning-cloud_rules.json"
+    },
     {
       "id": "2027-01-02-evening-cloud_rules",
       "date": "2027-01-02",

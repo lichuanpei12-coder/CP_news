@@ -1,0 +1,163 @@
+{
+  "id": "2027-01-02-morning-cloud_rules",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "slot_label": "早报",
+  "engine": "cloud_rules",
+  "engine_label": "📡 云端规则版",
+  "created_at": "2027-01-02T12:36:43+08:00",
+  "title": "2027-01-02 早报 · 精选快讯",
+  "tldr": [
+    "🇨🇳 总书记旗帜鲜明回答全面从严治党“五问” - 求是",
+    "🌍 France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+    "📈 OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+  ],
+  "sections": [
+    {
+      "category_id": "china",
+      "category_name": "中国国内大事",
+      "icon": "🇨🇳",
+      "items": [
+        {
+          "title": "总书记旗帜鲜明回答全面从严治党“五问” - 求是",
+          "summary": "总书记旗帜鲜明回答全面从严治党“五问” 求是 第一观察丨总书记旗帜鲜明回答全面从严治党“五问” 新华网 驳“反腐过头论” 习近平：如不重典治乱 中国境况难以想象 联合早报 习言道｜反腐败斗争永远在路上，没有休止符 搜狐网 习近平震怒 下属质疑挑战他的这项政策 焦点新闻",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ISVpmNDJiT3BacGRPZDdMY3NGYVR5QkFHSnZEbk92MzhQcnBhOGJ1LWVXQ25vVWFJSVhmMC1BbllidGhmMFVyMnE5WVQ0WEJITFZ5NkRCZVM0QjR1YmtEVWd0MlhCQmx0TGNkOEV3cWZVcHFINEp0ajNVMzc?oc=5",
+          "published_at": "2027-01-02T11:55:16+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "稳中求进，做好2027年经济工作：聚焦群众急难愁盼，扎实办好民生实事 - 中国科技网",
+          "summary": "稳中求进，做好2027年经济工作：聚焦群众急难愁盼，扎实办好民生实事 中国科技网 聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作） 人民日报 理论月刊丨孙学工：2027年就业升维大战略 搜狐网 明年经济怎么干？姚景源：抓好扩大内需和优先就业两件大事 新京报 中国人社部：2027年要落细落实就业优先政策 联合早报",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiODF4NmE0S3V5NXFLUWNnM2hFLUpSTWxlQmR4VVB5Rmd2UEJMOXhyZzFqdGE3TS1HUXdXbHZ4RjgtX2lWVVJrREdMMWJJTWxfLUhQa1N5VjJKNFZ6UGkyUEg2N3lVMUJRN0ZueTRYU1E?oc=5",
+          "published_at": "2027-01-02T08:30:46+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "福建平潭主岛正式实施货物“一线”放开、“二线”管住 - 东方财富",
+          "summary": "福建平潭主岛正式实施货物“一线”放开、“二线”管住 东方财富 福建平潭税收新政实施 首票入区退税货物、保税进口货物通关 搜狐网 开放向未来拥抱新机遇——平潭主岛实施“一线”放开、“二线”管住首日见闻- 民生 东南网 《中国经济时报》：（余心玎）平潭“一线”放开为企业减负增效、为两岸产业合作拓展空间 对外经济贸易大学新闻网 平潭综合实验区2027年起实施“一线” 放开、“二线”管住政策 央视网",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mamNWSjJseDMtaHVvWGx1dG9taVdEYlNkYmpYQXVjR0Vzc0JjV3NwVml2YUVvSmd2ckFPMUxSRzZhZThVRjdiLW5VTFhRS19yWGJiS3BIdVBxNnhQbmFwYUFFRHUwZw?oc=5",
+          "published_at": "2027-01-01T23:38:20+08:00",
+          "tags": [
+            "政策"
+          ]
+        },
+        {
+          "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年 - 求是",
+          "summary": "前瞻2027：党的二十一大召开 人民军队迎建军百年 求是 在Google 新闻上查看更多头条新闻和观点",
+          "source": "Google News 中国要闻",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MU1MtOUNtVklmcTlMMlEtYzY4THpWVWZyVGpGMXVkWFhQSXhBSjN5Z01OXy1HY2dwejVPWU0zOHdGNks1SU1mR2tEM2hRQXkzUmZ0MVU0QWVjLTNESnRtMGxpb1o2UHhidDh5UVdfZlpDemtQd2pXN0dmYjM?oc=5",
+          "published_at": "2027-01-02T11:56:07+08:00",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "category_id": "world",
+      "category_name": "国际地缘与突发",
+      "icon": "🌍",
+      "items": [
+        {
+          "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+          "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "published_at": "2027-01-02T10:06:00+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "开放合作是通往共同繁荣的必由之路——RCEP生效实施五周年成果启示 - 东方财富",
+          "summary": "开放合作是通往共同繁荣的必由之路——RCEP生效实施五周年成果启示 东方财富 述评丨开放合作是通往共同繁荣的必由之路——RCEP生效实施五周年成果启示- 中国日报网 China Daily 丽贝卡·玛丽亚|RCEP生效五周年：别让外界“噪音”打乱亚洲的发展节奏 观察者网 RCEP生效五周年激活区域经济新动能 新华网 海报：RCEP为推动双多边经贸合作注入强大动力--国际 人民网",
+          "source": "Reuters / Google News 国际",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tbHBpc3ZfNlJoaUNPaGxQSkd6amI2VzB4WHppN1A4Ni1KZ2FsaEJDUXViZ0JIWU9KamxNUDM2UXJfUVFKbFdDQjlCcERNMGJEeUdxX01TRjNOQ2dMWDgtNTZTdGZLdw?oc=5",
+          "published_at": "2027-01-02T09:54:26+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "published_at": "2027-01-02T07:37:25+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Iran fires missiles after new joint US-Israeli attack",
+          "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "published_at": "2027-01-02T07:14:56+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "category_id": "tech_finance",
+      "category_name": "科技与财经市场",
+      "icon": "📈",
+      "items": [
+        {
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "published_at": "2027-01-02T01:22:10+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "published_at": "2027-01-02T09:47:44+08:00",
+          "tags": [
+            "AI"
+          ]
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "published_at": "2027-01-01T02:30:00+08:00",
+          "tags": [
+            "AI",
+            "openai"
+          ]
+        },
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "published_at": "2027-01-02T02:00:00+08:00",
+          "tags": [
+            "AI"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "raw_fetched": 2143,
+    "estimated_tokens": 0,
+    "total_items": 12
+  }
+}
